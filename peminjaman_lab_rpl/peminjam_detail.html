@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <aside>
+      <div>
+        <div class="sidebar-title">
+          <h1><i class="fa-solid fa-door-open"></i> LAB PPLG</h1>
+        </div>
+        <div class="sidebar-menus">
+          <span>Pages</span>
+          <a  href="index.html"><i class="fas fa-gauge"></i> Dashboard</a>
+          <a href=""><i class="fa-solid fa-clipboard-list"></i> Laporan</a>
+          <span>Data</span>
+          <a href="peminjaman.html" ><i class="fa-solid fa-desktop"></i> Peminjaman</a>
+          <a href="peminjam.html" class="picked"><i class="fa-solid fa-users"></i> Peminjam</a>
+          <a href="barang.html"><i class="fa-solid fa-box-open"></i> Barang</a>
+        </div>
+      </div>
+      <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+    </aside>
+    <div class="wrapper">
+      <nav>
+        <div>
+          <input type="text" placeholder="Search..." />
+          <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div style="gap: 1rem">
+          <span style="color: white">adminpplg</span>
+          <i class="fa-solid fa-circle-user"></i>
+        </div>
+      </nav>
+      <header>
+        <h1>Wisnu Juniarta</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Dashboard</a>
+          <span>/</span>
+          <a href="peminjam.html">Peminjam</a>
+          <span>/</span>
+          <span>Winsu Juniarta</span>
+        </div>
+      </header>
+      <main>
+        <div class="detail">
+          <div>
+            <table class="invisible-table">
+              <tbody>
+                <tr>
+                  <td>Nama</td>
+                  <td>:</td>
+                  <td>Winsu Juniarta</td>
+                </tr>
+                <tr>
+                  <td>Status</td>
+                  <td>:</td>
+                  <td>Siswa</td>
+                </tr>
+                <tr>
+                  <td>Kelas</td>
+                  <td>:</td>
+                  <td>XI PPLG</td>
+                </tr>
+                <tr>
+                  <td colspan="3">
+                    <a href="">Lihat Peminjaman ></a>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="m-top" colspan="3">
+                    <a href="peminjam.html"><button class="btn-full">Back</button></a>
+                    <a href="peminjam_edit.html"><button>Edit</button></a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

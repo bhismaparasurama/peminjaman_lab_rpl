@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <aside>
+      <div>
+        <div class="sidebar-title">
+          <h1><i class="fa-solid fa-door-open"></i> LAB PPLG</h1>
+        </div>
+        <div class="sidebar-menus">
+          <span>Pages</span>
+          <a  href="index.html"><i class="fas fa-gauge"></i> Dashboard</a>
+          <a href=""><i class="fa-solid fa-clipboard-list"></i> Laporan</a>
+          <span>Data</span>
+          <a href="peminjaman.html" ><i class="fa-solid fa-desktop"></i> Peminjaman</a>
+          <a href="peminjam.html"><i class="fa-solid fa-users"></i> Peminjam</a>
+          <a href="barang.html" class="picked"><i class="fa-solid fa-box-open"></i> Barang</a>
+        </div>
+      </div>
+      <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+    </aside>
+    <div class="wrapper">
+      <nav>
+        <div>
+          <input type="text" placeholder="Search..." />
+          <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div style="gap: 1rem">
+          <span style="color: white">adminpplg</span>
+          <i class="fa-solid fa-circle-user"></i>
+        </div>
+      </nav>
+      <header>
+        <h1>Barang</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Dashboard</a>
+          <span>/</span>
+          <span>Barang</span>
+        </div>
+      </header>
+      <main>
+        <a href="peminjam.html">
+          <button class="btn-full" style="margin-bottom: 1.5rem;">Tambah Barang +</button>
+        </a>
+        <table>
+          <thead>
+            <tr class="title-th">
+              <td>Nama Barang</td>
+              <td>Foto</td>
+              <td>Status</td>
+              <td>Opsi</td>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lab</td>
+              <td><img src="https://rpmexpress.co.id/wp-content/uploads/2023/09/Istilah-Pengiriman-Barang-2048x1317.webp" alt=""></td>
+              <td>Dipinjam</td>
+              <td>
+                <a href="barang_detail.html"><i class="fas fa-eye"></i></a>
+                <a href="barang_edit.html"><i class="fas fa-edit"></i></a>
+                <a href=""><i class="fas fa-trash"></i></a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </main>
+    </div>
+  </body>
+</html>

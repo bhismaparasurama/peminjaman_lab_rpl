@@ -1,0 +1,347 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins";
+  margin: 0;
+  transition: all 0.3s ease;
+}
+:root {
+  --navy: #003468;
+  --dark-navy: #001f3d;
+  --light-navy: #003c78;
+  --black: #111111;
+  --white: #edf3ff;
+}
+body {
+  margin: 0;
+  display: flex;
+  background-color: var(--white);
+}
+
+button {
+  padding: 0.5rem 2rem;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  color: var(--navy);
+  border: 2px solid var(--navy);
+  background-color: transparent;
+}
+button:hover {
+  color: #fff;
+  background-color: var(--navy);
+}
+.btn-full {
+  color: #fff;
+  background-color: var(--navy);
+}
+.btn-full:hover {
+  background-color: var(--dark-navy);
+}
+.text-red {
+  color: #c50000;
+}
+.text-green {
+  color: #009a00;
+}
+aside {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 0 0.8rem 2rem;
+  height: 100dvh;
+  width: 18rem;
+  background-color: var(--dark-navy);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.input {
+  border: #c7cad1 1px solid;
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.3rem;
+}
+
+.flex-row {
+  display: flex;
+  gap: 1rem;
+}
+.flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sidebar-menus {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-top: 1rem;
+}
+a {
+  color: var(--navy);
+}
+a:hover {
+  color: var(--dark-navy);
+}
+h1 {
+  margin-bottom: 0.2rem;
+}
+aside h1 {
+  color: var(--white);
+  /* text-align: center; */
+  padding: 2.5rem 1.5rem;
+  margin: 0;
+  border-bottom: #062b50 solid 3px;
+}
+aside span {
+  padding: 0.5rem 1rem;
+  color: var(--white);
+}
+aside a {
+  text-decoration: none;
+  color: var(--white);
+  padding: 0.8rem 1.5rem;
+  width: 100%;
+  border-radius: 0.5rem;
+  display: flex;
+  gap: 0.2rem;
+  align-items: center;
+  font-size: 1rem;
+}
+aside a:hover {
+  color: var(--white);
+  background-color: #062b50;
+}
+.picked {
+  background-color: var(--light-navy);
+}
+.picked:hover {
+  background-color: var(--light-navy);
+}
+aside i {
+  width: 1rem;
+  margin-right: 1rem;
+  text-align: center;
+}
+
+nav {
+  padding: 2rem 2.5rem;
+  width: 100%;
+  background-color: #001429;
+  display: flex;
+  justify-content: space-between;
+}
+input,
+input:hover,
+input:focus {
+  outline: none;
+}
+nav > div {
+  display: flex;
+  align-items: center;
+}
+nav input {
+  font-size: 1rem;
+  padding: 0.6rem;
+  width: 25rem;
+  margin: 0;
+  border: none;
+  background-color: #ffffff;
+}
+nav button {
+  font-size: 1rem;
+  padding: 0.6rem 0.8rem;
+  color: var(--black);
+  background-color: var(--white);
+  border: 0;
+  border-radius: 0;
+}
+nav .fa-circle-user {
+  color: var(--white);
+  font-size: 2.8rem;
+}
+
+.wrapper {
+  margin-left: 18rem;
+  width: 100%;
+  height: 100dvh;
+}
+.wrapper header {
+  padding: 1.5rem 2.5rem 0;
+}
+
+.wrapper header .breadcrumb {
+  display: flex;
+  gap: 5px;
+}
+
+.wrapper main,
+.wrapper footer {
+  padding: 1.5rem 2.5rem;
+}
+.breadcrumb a {
+  color: var(--navy);
+}
+.breadcrumb a:hover {
+  color: var(--dark-navy);
+}
+
+.card {
+  padding: 2rem;
+  display: inline-block;
+  background-color: #ffffff;
+  border: 1px solid #e7eaf1;
+  border-radius: 0.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table, th, td, tr {
+  border: 1px solid #e7eaf1;
+}
+
+.title-th td {
+  text-align: center;
+  background: var(--navy);
+  color: var(--white);
+}
+
+td img {
+  max-width: 150px;
+}
+
+td {
+  padding: 8px 10px;
+  background-color: #ffffff;
+}
+
+td .fas {
+  padding: 0.5rem;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.fa-eye {
+  background-color: #0088c3;
+}
+
+.fa-edit {
+  background-color: #e4a800;
+}
+
+.fa-trash {
+  background-color: #c50000;
+}
+
+
+/* Login */
+.container-login {
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container-login > div {
+  aspect-ratio: 3/4;
+  height: 80%;
+  background-color: var(--dark-navy);
+}
+
+.login-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.login-form form {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem;
+  gap: 15px;
+  color: #ffffff;
+}
+
+.login-form form h1 {
+  font-size: 4rem;
+  line-height: 4rem;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.login-form form span {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-align: center;
+}
+
+.login-form form label {
+  font-size: 15px;
+}
+
+.login-form form > input {
+  outline: none;
+  border: none;
+  padding: 0.5rem;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+.button-form {
+  display: flex;
+  justify-content: end;
+  margin-top: 1rem;
+}
+
+.button-form input {
+  padding: 0.8rem 2rem;
+  outline: none;
+  border: none;
+  background-color: var(--light-navy);
+  color: #fff;
+  border-radius: 5px;
+}
+
+
+/* barang detail */
+.detail {
+  display: flex;
+  gap: 3rem;
+}
+
+.detail > div {
+  width: 100%;
+}
+
+.detail img {
+  width: 40%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.invisible-table,
+.invisible-table td,
+.invisible-table tr {
+  border: none;
+  background-color: transparent;
+}
+td a {
+  font-size: 1rem;
+  text-decoration: underline;
+}
+.m-top {
+  padding-top: 2rem;
+}
+
+/* barang edit */
+td > .input {
+  width: 100%;
+  font-size: 1rem;
+}
